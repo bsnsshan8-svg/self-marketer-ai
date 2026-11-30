@@ -1,5 +1,5 @@
 import { useEffect, useState, type ReactNode } from "react";
-import { Activity, ArrowDownRight, ArrowRight, ArrowUpRight, BarChart3, Bot, CalendarDays, Check, ChevronDown, CircleCheck, Globe2, Instagram, Layers3, MapPin, Menu, MessageCircle, MousePointer2, Phone, Search, ShieldCheck, Sparkles, Star, Target, TrendingUp, Users, Wallet, X, Zap } from "lucide-react";
+import { ArrowRight, ArrowUpRight, Bot, CalendarDays, Check, ChevronDown, CircleCheck, Globe2, Instagram, Layers3, MapPin, Menu, MessageCircle, MousePointer2, Search, ShieldCheck, Sparkles, Target, Users, X, Zap } from "lucide-react";
 import { CONFIG, hasStripeLink, hasWhatsAppNumber, whatsappUrl } from "../config";
 import { navLinks, problems, modules, steps, packageItems, faqs } from "../content";
 import { track } from "../lib/tracking";
