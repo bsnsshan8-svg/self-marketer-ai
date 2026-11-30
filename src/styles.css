@@ -377,3 +377,5 @@ h1,h2,h3,h4,b,strong{font-family:"Poppins",sans-serif}
 body.consent-visible .floating-wa{bottom:245px}@media(max-width:767px){body.consent-visible .floating-wa{bottom:255px}}
 .claim-content{max-width:100%;box-sizing:border-box;padding-left:max(24px,4vw);padding-right:max(24px,4vw)}
 .claim-content h2{font-size:clamp(2.25rem,7vw,8rem);white-space:normal;text-wrap:balance;overflow-wrap:normal;max-width:100%}
+
+button, [role="button"], summary { cursor: pointer; }
