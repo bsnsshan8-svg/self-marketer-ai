@@ -7,8 +7,8 @@ export const Route=createFileRoute("/")({
   {name:"description",content:"Simple AI-powered marketing guides and done-for-you growth systems for local businesses in Pakistan."},
   {property:"og:title",content:"Self Marketer AI | Get Found on Google"},
   {property:"og:description",content:"Learn to get found on Google and get more customers, or let us build the system for you."},
-  {property:"og:type",content:"website"},{property:"og:image",content:CONFIG.siteUrl+"/logo.png"},
-  {name:"twitter:card",content:"summary_large_image"},{name:"twitter:image",content:CONFIG.siteUrl+"/logo.png"}
+  {property:"og:type",content:"website"},
+  {name:"twitter:card",content:"summary_large_image"}
  ],links:[{rel:"canonical",href:CONFIG.siteUrl}]}),
  component:()=> <><script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify([
   {"@context":"https://schema.org","@type":"Organization",name:"Self Marketer AI",url:CONFIG.siteUrl,email:CONFIG.email,parentOrganization:{"@type":"Organization",name:"Genrationz LLC"},logo:CONFIG.siteUrl+"/logo.png"},
