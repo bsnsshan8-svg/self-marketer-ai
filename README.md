@@ -15,12 +15,12 @@ Requires Node.js 20+ and npm.
 
 - src/config.ts — Stripe Payment Link, WhatsApp number, optional booking link, handbook access URL, email, analytics IDs, domain, refund wording and order-bump description.
 - src/content.ts — navigation, section copy, handbook modules, checklist and FAQ copy.
-- public/logo.png — add the approved Self Marketer AI logo here. It is used in the header, footer, favicon and social preview.
+- src/assets/logo.png.asset.json — CDN pointer for the Self Marketer AI logo. It is used in the header, thank-you page and structured data. public/favicon.png is the browser-tab icon.
 - public/azan.jpg — optional founder photo reserved for a future About section addition.
 
 ## Launch checklist
 
-1. Add your approved logo as public/logo.png.
+1. Keep the approved logo at src/assets/logo.png.asset.json (CDN) and public/favicon.png.
 2. Set stripeLink to the Stripe Payment Link for the Rs 1,000 handbook and Rs 700 order bump.
 3. Set whatsappNumber in international format without a plus sign, e.g. 923001234567.
 4. Add the handbook access URL to handbookAccessLink.

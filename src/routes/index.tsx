@@ -1,5 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { MarketingSite } from "../components/Site";
+import logoAsset from "../assets/logo.png.asset.json";
 import { CONFIG } from "../config";
 export const Route=createFileRoute("/")({
  head:()=>({meta:[
@@ -11,7 +12,7 @@ export const Route=createFileRoute("/")({
   {name:"twitter:card",content:"summary_large_image"}
  ],links:[{rel:"canonical",href:CONFIG.siteUrl}]}),
  component:()=> <><script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify([
-  {"@context":"https://schema.org","@type":"Organization",name:"Self Marketer AI",url:CONFIG.siteUrl,email:CONFIG.email,parentOrganization:{"@type":"Organization",name:"Genrationz LLC"},logo:CONFIG.siteUrl+"/logo.png"},
+  {"@context":"https://schema.org","@type":"Organization",name:"Self Marketer AI",url:CONFIG.siteUrl,email:CONFIG.email,parentOrganization:{"@type":"Organization",name:"Genrationz LLC"},logo:logoAsset.url},
   {"@context":"https://schema.org","@type":"Product",name:"The Self Marketer AI Handbook",description:"A practical digital handbook for local businesses.",offers:{"@type":"Offer",price:"1000",priceCurrency:"PKR",availability:"https://schema.org/InStock"}}
  ])}}/><MarketingSite/></>
 });
