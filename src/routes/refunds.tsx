@@ -1,0 +1,5 @@
+import { createFileRoute } from "@tanstack/react-router";
+import { LegalLayout } from "../components/Site";
+import { legalNotice } from "../content";
+import { CONFIG } from "../config";
+export const Route=createFileRoute("/refunds")({head:()=>({meta:[{title:"Refund Policy | Self Marketer AI"}]}),component:()=> <LegalLayout title="Refund Policy"><p className="notice">{legalNotice}</p><p>{CONFIG.refundText}</p><h2>How to request help</h2><p>Email {CONFIG.email} with your order details. Include the email address used at checkout so we can find your purchase.</p><h2>Digital delivery</h2><p>The handbook is digital and no physical delivery is made. If you cannot access your purchase, contact us and we will help.</p><h2>Done-for-you services</h2><p>Cancellation or refund requests for done-for-you services will be handled according to the written scope and agreement confirmed before work starts.</p></LegalLayout>});
