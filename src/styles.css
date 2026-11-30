@@ -309,7 +309,7 @@ h1,h2,h3,h4,b,strong{font-family:"Poppins",sans-serif}
 .wall-pin{position:sticky;top:0;height:100vh;overflow:hidden;display:grid;place-items:center;background:radial-gradient(ellipse at 50% 48%,#003df52a,transparent 60%),#0B1B3B}
 .wall-grid{position:relative;width:min(1180px,calc(100% - 48px));height:100%;display:grid;grid-template-columns:repeat(4,1fr);grid-template-rows:repeat(2,1fr);align-items:center;justify-items:center;gap:18px}
 .wall-card{z-index:1;width:100%;max-width:220px;min-height:145px;padding:17px;border:1px solid #ffffff22;border-radius:17px;background:#F5F7FF;color:#0B1B3B;box-shadow:0 22px 55px #0004;will-change:transform}
-.wall-card-0{transform:rotate(-7deg)}.wall-card-1{transform:rotate(5deg)}.wall-card-2{transform:rotate(-5deg)}.wall-card-3{transform:rotate(6deg)}.wall-card-4{transform:rotate(5deg)}.wall-card-5{transform:rotate(-6deg)}.wall-card-6{transform:rotate(7deg)}.wall-card-7{transform:rotate(-5deg)}
+.wall-card-0{rotate:-7deg}.wall-card-1{rotate:5deg}.wall-card-2{rotate:-5deg}.wall-card-3{rotate:6deg}.wall-card-4{rotate:5deg}.wall-card-5{rotate:-6deg}.wall-card-6{rotate:7deg}.wall-card-7{rotate:-5deg}
 .wall-google b,.wall-google small,.wall-chat b,.wall-dashboard b,.wall-dashboard small,.wall-calendar b,.wall-calendar small,.wall-notification small,.wall-book small,.wall-book span,.wall-map small{display:block}
 .wall-google b,.wall-chat b,.wall-dashboard b,.wall-calendar b,.wall-notification b,.wall-map b{font-size:12px}
 .wall-stars{display:block;color:#f3ad2f;letter-spacing:2px;font-size:16px;margin:7px 0}
