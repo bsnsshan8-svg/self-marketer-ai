@@ -1,24 +1,40 @@
-# Self-Marketer AI
+# Self Marketer AI
 
-i want you to build a page with the Name on it Self Marketer Ai
+A mobile-first marketing website for local business owners in Pakistan. Built with React, TypeScript, Vite, Tailwind CSS v4 and TanStack Start routing to preserve the existing Lovable-connected project setup.
 
-This project was built with [Lovable](https://lovable.dev).
+## Run locally
 
-## Build with Lovable
+Requires Node.js 20+ and npm.
 
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/212bf078-0b4b-4d4b-b4c2-59657fbed54a).
+    npm install
+    npm run dev
+    npm run build
+    npm run preview
 
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
+## Files to edit before launch
 
-## Development
+- src/config.ts — Stripe Payment Link, WhatsApp number, optional booking link, handbook access URL, email, analytics IDs, domain, refund wording and order-bump description.
+- src/content.ts — navigation, section copy, handbook modules, checklist and FAQ copy.
+- public/logo.png — add the approved Self Marketer AI logo here. It is used in the header, footer, favicon and social preview.
+- public/azan.jpg — optional founder photo reserved for a future About section addition.
 
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
+## Launch checklist
 
-```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
-npm run dev
-```
+1. Add your approved logo as public/logo.png.
+2. Set stripeLink to the Stripe Payment Link for the Rs 1,000 handbook and Rs 700 order bump.
+3. Set whatsappNumber in international format without a plus sign, e.g. 923001234567.
+4. Add the handbook access URL to handbookAccessLink.
+5. Set the Stripe after-payment redirect to https://YOUR-DOMAIN/thank-you.
+6. Replace YOUR-DOMAIN in src/config.ts and public/sitemap.xml with your production domain.
+7. Add Meta Pixel and Google Tag IDs if you want tracking.
+8. Review the privacy, terms and refunds templates with a qualified professional before relying on them.
+9. Test both main buttons on a real phone, including the WhatsApp message and Stripe checkout.
+10. Test the thank-you page and purchase event, then submit the sitemap to Google Search Console.
+
+## Notes
+
+- Payment and WhatsApp values are placeholders until you add your live links.
+- The site has no backend and does not store payment details.
+- This repository uses TanStack Start file-based routing because that is already configured in the Lovable-connected project. Routes are in src/routes/.
+- The requested React Router migration was intentionally avoided to preserve the existing Lovable project setup.
+- Replace the campaign results with verified figures if the claims change. Results vary by business.
