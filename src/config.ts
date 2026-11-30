@@ -8,7 +8,7 @@ export const CONFIG = {
   handbookAccessLink: "HANDBOOK_ACCESS_LINK_PLACEHOLDER",
   bumpDescription: "An extra pack of ready-made templates.",
   refundText: "If the handbook is not what you expected, message us within 7 days and we will sort it out.",
-  siteUrl: "https://selfmarketerai.com",
+  siteUrl: "https://YOUR-DOMAIN",
 } as const;
 export const hasStripeLink = CONFIG.stripeLink.startsWith("https://");
 export const hasWhatsAppNumber = /^\\d{10,15}$/.test(CONFIG.whatsappNumber) && !CONFIG.whatsappNumber.includes("PLACEHOLDER");
