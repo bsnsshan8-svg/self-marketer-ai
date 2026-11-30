@@ -28,3 +28,5 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+- Keep the screenshot proof gallery in a dedicated ProofWall component with Radix Dialog lightboxes, so focus trapping, Escape, outside-click closing and focus restoration share proven accessible behavior.
