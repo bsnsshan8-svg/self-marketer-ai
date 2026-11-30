@@ -1,9 +1,11 @@
+type Fbq = ((...args: any[]) => void) & {
+ queue?: IArguments[];
+ loaded?: boolean;
+ version?: string;
+ callMethod?: (...args: any[]) => void;
+};
 declare global {
- interface Window {
-  fbq?: ((...args: any[]) => void) & { queue?: IArguments[]; loaded?: boolean; version?: string; callMethod?: (...args: any[]) => void };
-  gtag?: (...args: any[]) => void;
-  dataLayer?: any[];
- }
+ interface Window { fbq?: Fbq; gtag?: (...args: any[]) => void; dataLayer?: any[]; }
 }
 export function track(name: string, params: Record<string, unknown> = {}) {
  if (typeof window === "undefined") return;
@@ -19,10 +21,10 @@ export function setupTracking(pixel: string, google: string) {
     const args = arguments;
     if (fbq.callMethod) fbq.callMethod.apply(fbq, args as any);
     else (fbq.queue = fbq.queue || []).push(args);
-   } as Window["fbq"];
-   fbq!.queue = [];
-   fbq!.loaded = true;
-   fbq!.version = "2.0";
+   } as Fbq;
+   fbq.queue = [];
+   fbq.loaded = true;
+   fbq.version = "2.0";
    window.fbq = fbq;
   }
   const s=document.createElement("script"); s.id="meta-pixel"; s.async=true; s.src="https://connect.facebook.net/en_US/fbevents.js";
