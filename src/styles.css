@@ -183,3 +183,13 @@ html{scroll-behavior:auto}body{background:#0B1B3B;font-family:"Poppins",sans-ser
 @media(max-width:640px){.header.cinematic-header{height:72px}.cinematic-header .headrow{height:72px}.cinematic-header.is-scrolled{height:68px}.cinematic-header.is-scrolled .headrow{height:68px}.cinematic-header .brand-symbol{width:41px;height:41px}.header-wordmark{font-size:9px;letter-spacing:1px}.header-actions{gap:7px}.whatsapp-round{width:38px;height:38px}.menu-pill{height:38px;padding:0 13px;gap:10px}.header-book{display:none}.hero-cinematic{min-height:850px;height:100svh;max-height:980px}.cinematic-inner{padding-top:125px;padding-bottom:30px}.cinematic-headline{margin-top:25px;margin-bottom:auto}.headline-line{font-size:clamp(3.5rem,12.8vw,6.1rem);letter-spacing:-.04em}.line-1{margin-left:5vw}.line-2{margin-left:9vw}.google-stack{left:42%;top:61%;transform:scale(.68);transform-origin:top left}.cinematic-bottom{flex-direction:column;align-items:stretch;gap:18px;padding-bottom:26px}.cinematic-bottom p{font-size:11px;max-width:330px}.cinematic-ctas{width:100%;gap:7px}.cinematic-btn{min-height:49px;padding:0 10px;font-size:9px;gap:6px}.cinematic-btn svg{width:12px}.hero-scroll-mark{bottom:7px;font-size:6px}.menu-overlay{padding:100px 23px 25px}.menu-overlay nav a{font-size:clamp(39px,12vw,62px);gap:15px}.menu-overlay nav a span{width:22px}.menu-overlay-foot{font-size:7px;letter-spacing:1px}}
 @media(max-width:380px){.headline-line{font-size:3.45rem}.google-stack{left:37%;top:60%;transform:scale(.61)}.cinematic-ctas{flex-direction:column}.cinematic-btn{width:100%}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.headline-mask>span{transform:none!important}.google-stack{opacity:1!important}}
+
+/* Shared design tokens for remaining sections; their content/layout stays unchanged */
+:root{--color-cobalt:#003DF5;--color-soft-accent:#4D7CFF;--color-deep:#0B1B3B;--color-light:#F5F7FF}
+body,button,input,textarea{font-family:"Poppins",sans-serif}
+h1,h2,h3,h4,b,strong{font-family:"Poppins",sans-serif}
+.soft,.white{background:#F5F7FF;color:#0B1B3B}
+.navy{background:#0B1B3B;color:#F5F7FF}
+.navy:after,.footer:after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.035;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.footer{position:relative;background:#0B1B3B}
+.btn,.card,.offer,.faq-item button,.about-link{transition-timing-function:var(--ease)}
