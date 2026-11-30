@@ -11,7 +11,7 @@ export const CONFIG = {
   siteUrl: "https://YOUR-DOMAIN",
 } as const;
 export const hasStripeLink = CONFIG.stripeLink.startsWith("https://");
-export const hasWhatsAppNumber = /^\\d{10,15}$/.test(CONFIG.whatsappNumber) && !CONFIG.whatsappNumber.includes("PLACEHOLDER");
+export const hasWhatsAppNumber = /^\d{10,15}$/.test(CONFIG.whatsappNumber) && !CONFIG.whatsappNumber.includes("PLACEHOLDER");
 export function whatsappUrl() {
   let text = "Hi, I want to know about the Self Marketer AI done-for-you package";
   if (typeof window !== "undefined") {
