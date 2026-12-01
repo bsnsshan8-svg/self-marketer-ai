@@ -33,13 +33,6 @@ export function MotionSystem() {
 
     const media = gsap.matchMedia();
     media.add("(min-width: 768px)", () => {
-      const hero = root.querySelector<HTMLElement>(".hero-flash");
-      if (hero) {
-        gsap.timeline({ scrollTrigger: { trigger: hero, start: "top top", end: "+=45%", scrub: 0.7, pin: true, pinSpacing: true, anticipatePin: 1 } })
-          .to(".hero-flash-copy", { y: -80, ease: "none" }, 0)
-          .to(".hero-coin-field", { scale: 1.14, rotate: 7, ease: "none" }, 0)
-          .to(".hero-flash .cinematic-bottom", { y: -25, opacity: 0.35, ease: "none" }, 0);
-      }
       const paths = root.querySelector<HTMLElement>(".paths-section");
       const viewport = root.querySelector<HTMLElement>(".paths-viewport");
       const pathTrack = root.querySelector<HTMLElement>(".paths-track");
