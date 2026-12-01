@@ -798,3 +798,10 @@ button, [role="button"], summary { cursor: pointer; }
 @media(min-width:768px){.hero-flash h1 .headline-mask{display:inline-block;margin-right:.28em}.hero-flash h1{font-size:clamp(46px,6.1vw,98px);max-width:1280px}.hero-flash .cinematic-inner{padding-top:128px;gap:28px}}
 .hero-stage{order:2!important}.hero-flash .cinematic-bottom{order:3!important}
 @media(max-width:767px){.hero-flash .cinematic-inner{gap:22px}.hero-flash h1{font-size:40px}.hero-stage{margin:0}}
+
+/* titles fill from grey to white */
+.graphic-title,.seo-heading .graphic-title{color:transparent}
+.graphic-title>span:first-child{-webkit-text-stroke:0;color:rgba(245,247,255,.3)}
+.graphic-title-fill,.graphic-title-fill::after{color:#fff}
+.flash-site .paths-intro .graphic-title>span:first-child,.flash-site .handbook-heading .graphic-title>span:first-child,.flash-site .faq-intro .graphic-title>span:first-child{-webkit-text-stroke:0;color:rgba(11,27,59,.26)}
+.flash-site .paths-intro .graphic-title-fill,.flash-site .handbook-heading .graphic-title-fill,.flash-site .faq-intro .graphic-title-fill{color:var(--graphic-ink)}
