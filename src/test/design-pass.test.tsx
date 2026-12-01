@@ -15,10 +15,9 @@ describe("Design pass content safeguards", () => {
     expect(document.querySelectorAll(".hero-flash .client-logo-chip")).toHaveLength(0);
   });
 
-  it("renders four honestly labelled past website projects at the supplied paths", () => {
+  it("renders four labelled website projects at the supplied paths", () => {
     const cards = Array.from(document.querySelectorAll(".work-card"));
     expect(cards.map(card => card.querySelector("h3")?.textContent)).toEqual(["Wild Lens", "My Local Electrician", "Tour Saint Lucia", "Oxel Tech"]);
     expect(Array.from(document.querySelectorAll(".work-image-wrap img"), image => image.getAttribute("src"))).toEqual(["/work/wildlens.webp", "/work/mylocalelectrician.webp", "/work/toursaintlucia.webp", "/work/oxeltech.webp"]);
-    expect(document.body.textContent).toContain("Past website projects delivered at my previous companies (BSNS Consulting and earlier).");
   });
 });

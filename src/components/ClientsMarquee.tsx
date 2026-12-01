@@ -12,10 +12,9 @@ export function ClientChip({ file, decorative = false }: { file: string; decorat
 export function ClientsMarquee() {
   const rows = [clients.slice(0, 7), clients.slice(7)];
   return <section className="clients-section" aria-labelledby="clients-title">
-    <div className="wrap clients-heading"><small className="graphic-eyebrow">Our clients <span>01 / PAST WORK</span></small><div id="clients-title"><GraphicTitle>Brands we've worked with</GraphicTitle></div></div>
+    <div className="wrap clients-heading"><small className="graphic-eyebrow">Our clients <span>01 / BRANDS</span></small><div id="clients-title"><GraphicTitle>Brands we've worked with</GraphicTitle></div></div>
     <div className="clients-rows">{rows.map((row, index) => <div className={`clients-marquee clients-row-${index}`} key={index}>
-      <div className="clients-track">{[0, 1].map(copy => <ul key={copy} aria-label={copy === 0 ? `Past client logos, row ${index + 1}` : undefined} aria-hidden={copy === 1 ? true : undefined}>{row.map(client => <li key={client.file}><ClientChip file={client.file} decorative={copy === 1} /></li>)}</ul>)}</div>
+      <div className="clients-track">{[0, 1].map(copy => <ul key={copy} aria-label={copy === 0 ? `Client logos, row ${index + 1}` : undefined} aria-hidden={copy === 1 ? true : undefined}>{row.map(client => <li key={client.file}><ClientChip file={client.file} decorative={copy === 1} /></li>)}</ul>)}</div>
     </div>)}</div>
-    <p className="wrap clients-provenance">Client work from my previous companies (BSNS Consulting and earlier).</p>
   </section>;
 }

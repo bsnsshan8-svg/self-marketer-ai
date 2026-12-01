@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { clientResults } from "../lib/client-results";
 
-describe("Supplied original PPC account facts", () => {
+describe("Supplied PPC figures", () => {
   it("keeps Tiptop at 570.99% ROAS and 3.3K conversions", () => {
     const result = clientResults.find(r => r.file === "tiptop");
     expect(result?.metric).toBe(570.99);
