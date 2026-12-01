@@ -848,3 +848,44 @@ button, [role="button"], summary { cursor: pointer; }
 .trust-strip .clients-track ul{gap:56px;padding-right:56px}
 @media (max-width:767px){.trust-strip{padding-top:26px}.trust-strip .clients-track ul{gap:36px;padding-right:36px}.trust-strip .client-logo-img{height:32px}}
 .hero-end{bottom:max(2.5svh,14px);gap:10px}.hero-end::before{content:"";position:absolute;left:0;right:0;bottom:-20px;height:180px;background:linear-gradient(to top,rgba(4,10,30,.85),transparent);z-index:-1;pointer-events:none}
+.hero-flash.hero-reveal{height:400svh}
+.hero-vid-zoom{position:absolute;inset:0;will-change:transform}
+.hero-vid-zoom .hero-stage-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+/* showcase v4: stacking cards */
+.wk-section{overflow:visible!important;background:transparent}
+.wk-section .work-mesh{display:none}
+.wk-stack{position:relative;margin-top:10px}
+.wk-slot{height:min(92svh,780px);position:relative}
+.wk-slot:last-child{height:auto}
+.wk-card{position:sticky;top:calc(88px + var(--wk-i)*16px);height:min(76svh,640px);border-radius:34px;overflow:hidden;display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.5fr);align-items:center;gap:20px;padding:clamp(24px,4vw,56px);background:linear-gradient(145deg,#0b1d52 0%,#071238 55%,#050c26 100%);border:1px solid rgba(160,185,255,.18);box-shadow:0 40px 90px -40px rgba(0,0,0,.8);transform-origin:50% 0}
+.wk-glow{position:absolute;right:-12%;top:-25%;width:70%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,var(--wk-glow) 0%,transparent 65%);opacity:.5;filter:blur(30px);pointer-events:none}
+.wk-info{position:relative;z-index:2;display:flex;flex-direction:column;gap:16px;align-items:flex-start}
+.wk-num{font-size:clamp(54px,8vw,120px);font-weight:800;line-height:.9;letter-spacing:-.04em;color:transparent;-webkit-text-stroke:1.5px rgba(210,222,255,.55)}
+.wk-num small{font-size:.22em;letter-spacing:.1em;-webkit-text-stroke:0;color:rgba(210,222,255,.5);font-weight:700}
+.wk-info h3{font-size:clamp(28px,3.6vw,56px);line-height:1.02;letter-spacing:-.03em;color:#fff;margin:0;font-weight:800}
+.wk-cat{padding:8px 14px;border-radius:999px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);font-size:13px;font-weight:600;color:#dbe5ff}
+.wk-live{display:inline-flex;align-items:center;gap:8px;font-size:13px;color:rgba(219,229,255,.75);font-weight:600}
+.wk-live i{width:8px;height:8px;border-radius:50%;background:#35e08a;box-shadow:0 0 0 4px rgba(53,224,138,.2)}
+.wk-live svg{width:15px;height:15px}
+.wk-device{position:relative;z-index:2;perspective:1400px;transform-origin:50% 100%;border-radius:18px;overflow:hidden;background:#0a1230;border:1px solid rgba(190,205,255,.3);box-shadow:0 50px 90px -30px rgba(0,0,0,.85),0 0 80px -20px var(--wk-glow);transform-style:preserve-3d}
+.wk-bar{height:40px;display:flex;align-items:center;gap:14px;padding:0 14px;background:#eef1fb}
+.wk-bar .browser-dots i{width:10px;height:10px}
+.wk-url{flex:1;padding:5px 12px;border-radius:999px;background:#fff;font-size:12px;font-weight:600;color:#26335c;text-align:center;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.wk-shot{aspect-ratio:1280/593;overflow:hidden;background:#050b1d}
+.wk-shot img{display:block;width:100%;height:112%;object-fit:cover;object-position:top}
+.wk-dim{position:absolute;inset:0;background:#030818;pointer-events:none;z-index:5}
+@media(max-width:767px){
+ .wk-slot{height:min(88svh,700px)}
+ .wk-card{grid-template-columns:1fr;align-content:start;gap:18px;height:min(80svh,640px);top:calc(78px + var(--wk-i)*12px);padding:22px;border-radius:26px}
+ .wk-info{gap:10px}
+ .wk-num{font-size:52px}
+ .wk-info h3{font-size:28px}
+ .wk-device{order:-1}
+}
+@media(prefers-reduced-motion:reduce){.wk-card{position:relative;top:0;height:auto;margin-bottom:24px}.wk-slot{height:auto}}
+.wk-slot{position:sticky;top:calc(88px + var(--wk-i)*16px);height:min(76svh,640px);margin-bottom:26svh}
+.wk-slot:last-child{margin-bottom:0;height:min(76svh,640px)}
+.wk-card{position:relative;top:0;height:100%}
+.wk-shot img{height:100%}
+@media(max-width:767px){.wk-slot{top:calc(78px + var(--wk-i)*12px);height:min(80svh,640px);margin-bottom:22svh}.wk-card{height:100%}}
+@media(prefers-reduced-motion:reduce){.wk-slot{position:relative;top:0;height:auto;margin-bottom:24px}.wk-card{height:auto}}

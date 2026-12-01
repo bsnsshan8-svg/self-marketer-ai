@@ -33,7 +33,7 @@ function Hero(){
   const wide=m.W/m.H>=1.45;const tw=m.W,th=wide?m.H:Math.min(m.H,m.W*9/16);const tx=0,ty=(m.H-th)/2;
   const e=useTransform(scrollYProgress,[0,.5],[0,1],{clamp:true,ease:(t:number)=>t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2});
   const left=useTransform(e,v=>m.x+(tx-m.x)*v);const top=useTransform(e,v=>m.y+(ty-m.y)*v);const width=useTransform(e,v=>m.w+(tw-m.w)*v);const height=useTransform(e,v=>m.h+(th-m.h)*v);const radius=useTransform(e,v=>16*(1-v));
-  const textO=useTransform(scrollYProgress,[0,.2],[1,0]);const textY=useTransform(scrollYProgress,[0,.3],[0,-70]);const shade=useTransform(e,v=>v*.9);
+  const textO=useTransform(scrollYProgress,[0,.2],[1,0]);const textY=useTransform(scrollYProgress,[0,.3],[0,-70]);const shade=useTransform(e,v=>v*.9);const zoom=useTransform(scrollYProgress,[0,.45,.75,1],[1,1,1.22,1]);
   useMotionValueEvent(scrollYProgress,"change",v=>setCtaOn(v>.6));
   const lines=["WE GET YOU","FOUND ON","GOOGLE."];
   const call=hasWhatsAppNumber?whatsappUrl():"mailto:"+CONFIG.email+"?subject=Free%20Call";
@@ -50,7 +50,7 @@ function Hero(){
         </div>
       </motion.div>
       {!reduce&&<motion.div className="hero-video-layer" style={{left,top,width,height,borderRadius:radius,opacity:m.ready?1:0}}>
-        <video className="hero-stage-video" autoPlay muted loop playsInline preload="auto" poster="/video/hero-poster.webp" aria-label="Showreel of websites, SEO growth and ad results from our clients"><source src="/video/hero-720.mp4" type="video/mp4" media="(max-width: 900px)"/><source src="/video/hero.mp4" type="video/mp4"/></video>
+        <motion.div className="hero-vid-zoom" style={{scale:zoom}}><video className="hero-stage-video" autoPlay muted loop playsInline preload="auto" poster="/video/hero-poster.webp" aria-label="Showreel of websites, SEO growth and ad results from our clients"><source src="/video/hero-720.mp4" type="video/mp4" media="(max-width: 900px)"/><source src="/video/hero.mp4" type="video/mp4"/></video></motion.div>
         <motion.div className="hero-vid-shade" style={{opacity:shade}}/>
       </motion.div>}
       <div className={"hero-end"+(ctaOn?" on":"")}><div className="hero-stage-label"><i/> LIVE CLIENT WORK · REAL RESULTS</div><div className="cinematic-ctas"><Button asChild className="cinematic-btn btn-white"><a href={buy} onClick={()=>track("InitiateCheckout",{value:1000,currency:"PKR"})}>Get the Handbook – Rs 1,000 <ArrowRight/></a></Button><Button asChild variant="outline" className="cinematic-btn btn-outline"><a href={call} onClick={()=>track("Lead",{content_name:"Done-for-you package"})}>Book a Free Call <ArrowUpRight/></a></Button></div></div>
