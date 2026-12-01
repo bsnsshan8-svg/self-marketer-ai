@@ -3,10 +3,10 @@ import { MarketingSite } from "../components/Site";
 import { CONFIG } from "../config";
 export const Route=createFileRoute("/")({
  head:()=>({meta:[
-  {title:"Self Marketer AI | Get Found on Google and Get More Customers in Pakistan"},
+  {title:"Self Marketer AI | Grow Your Business With AI"},
   {name:"description",content:"Simple AI-powered marketing guides and done-for-you growth systems for local businesses in Pakistan."},
-  {property:"og:title",content:"Self Marketer AI | Get Found on Google"},
-  {property:"og:description",content:"Learn to get found on Google and get more customers, or let us build the system for you."},
+  {property:"og:title",content:"Self Marketer AI | Grow Your Business With AI"},
+  {property:"og:description",content:"Learn to get more customers using AI with our handbook, or let us do it all for you."},
   {property:"og:type",content:"website"},
   {property:"og:image",content:"https://selfmarketer.genrationz.com/logo.png"},{name:"twitter:image",content:"https://selfmarketer.genrationz.com/logo.png"},{name:"twitter:card",content:"summary_large_image"}
  ],links:[{rel:"canonical",href:CONFIG.siteUrl}]}),

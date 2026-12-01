@@ -35,7 +35,7 @@ function Hero(){
   const left=useTransform(e,v=>m.x+(tx-m.x)*v);const top=useTransform(e,v=>m.y+(ty-m.y)*v);const width=useTransform(e,v=>m.w+(tw-m.w)*v);const height=useTransform(e,v=>m.h+(th-m.h)*v);const radius=useTransform(e,v=>16*(1-v));
   const textO=useTransform(scrollYProgress,v=>Math.max(0,1-v/.2));const textY=useTransform(scrollYProgress,v=>-70*Math.min(1,v/.3));const shade=useTransform(e,v=>v*.9);const zoom=useTransform(scrollYProgress,v=>v<.45?1:v<.75?1+.22*(v-.45)/.3:1.22-.22*(v-.75)/.25);
   useMotionValueEvent(scrollYProgress,"change",v=>setCtaOn(v>.6));
-  const lines=["WE GET YOU","FOUND ON","GOOGLE."];
+  const lines=["GROW YOUR","BUSINESS","WITH AI."];
   const call=hasWhatsAppNumber?whatsappUrl():"mailto:"+CONFIG.email+"?subject=Free%20Call";
   const buy=hasStripeLink?CONFIG.stripeLink:"#handbook";
   return <section ref={secRef} className={"hero hero-cinematic hero-flash hero-reveal"+(reduce?" hero-static":"")}>
@@ -44,8 +44,8 @@ function Hero(){
       <motion.div className="hero-text-layer" style={reduce?{}:{opacity:textO,y:textY}}>
         <div className="wrap cinematic-inner">
           <div className="hero-flash-grid"><div className="hero-flash-copy"><small className="hero-brand-name">SELF MARKETER AI <Sparkles aria-hidden="true"/></small>
-            <h1 aria-label="We get you found on Google.">{lines.map((line,i)=><span className={"headline-mask hl-"+(i+1)} key={line}>{line.split(" ").map(word=><span className="hero-word-mask" key={word}><span className="hero-word">{word}</span></span>)}{i===1&&<span ref={slotRef} className="hero-slot" aria-hidden="true"/>}</span>)}</h1></div></div>
-          <div className="cinematic-bottom"><p>We help local businesses get found on Google and turn searches into customers. Do it yourself with our AI handbook for Rs 1,000, or let us do it all for you.</p><div className="hero-action-group"><div className="cinematic-ctas"><Button asChild className="cinematic-btn btn-white"><a href={buy} onClick={()=>track("InitiateCheckout",{value:1000,currency:"PKR"})}>Get the Handbook – Rs 1,000 <ArrowRight/></a></Button><Button asChild variant="outline" className="cinematic-btn btn-outline"><a href={call} onClick={()=>track("Lead",{content_name:"Done-for-you package"})}>Book a Free Call <ArrowUpRight/></a></Button></div><Button variant="ghost" className="tour-trigger" type="button" onClick={()=>window.dispatchEvent(new Event("smai:open-tour"))}>Take the 20-second tour <ArrowRight size={15}/></Button></div></div>
+            <h1 aria-label="Grow your business with AI.">{lines.map((line,i)=><span className={"headline-mask hl-"+(i+1)} key={line}>{line.split(" ").map(word=><span className="hero-word-mask" key={word}><span className="hero-word">{word}</span></span>)}{i===1&&<span ref={slotRef} className="hero-slot" aria-hidden="true"/>}</span>)}</h1></div></div>
+          <div className="cinematic-bottom"><p>We help local businesses get more customers using AI. Learn to do it yourself with our handbook for Rs 1,000, or let us do it all for you.</p><div className="hero-action-group"><div className="cinematic-ctas"><Button asChild className="cinematic-btn btn-white"><a href={buy} onClick={()=>track("InitiateCheckout",{value:1000,currency:"PKR"})}>Get the Handbook – Rs 1,000 <ArrowRight/></a></Button><Button asChild variant="outline" className="cinematic-btn btn-outline"><a href={call} onClick={()=>track("Lead",{content_name:"Done-for-you package"})}>Book a Free Call <ArrowUpRight/></a></Button></div><Button variant="ghost" className="tour-trigger" type="button" onClick={()=>window.dispatchEvent(new Event("smai:open-tour"))}>Take the 20-second tour <ArrowRight size={15}/></Button></div></div>
           <div className="hero-scroll-mark"><span/> SCROLL TO WATCH</div>
         </div>
       </motion.div>
