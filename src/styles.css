@@ -889,3 +889,4 @@ button, [role="button"], summary { cursor: pointer; }
 .wk-shot img{height:100%}
 @media(max-width:767px){.wk-slot{top:calc(78px + var(--wk-i)*12px);height:min(80svh,640px);margin-bottom:22svh}.wk-card{height:100%}}
 @media(prefers-reduced-motion:reduce){.wk-slot{position:relative;top:0;height:auto;margin-bottom:24px}.wk-card{height:auto}}
+.hero-reveal .hero-text-layer,.hero-reveal .hero-text-layer *,.hero-reveal .hero-video-layer,.hero-reveal .hero-vid-zoom,.hero-reveal .hero-vid-shade{transition:none!important}

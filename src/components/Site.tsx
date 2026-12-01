@@ -33,7 +33,7 @@ function Hero(){
   const wide=m.W/m.H>=1.45;const tw=m.W,th=wide?m.H:Math.min(m.H,m.W*9/16);const tx=0,ty=(m.H-th)/2;
   const e=useTransform(scrollYProgress,[0,.5],[0,1],{clamp:true,ease:(t:number)=>t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2});
   const left=useTransform(e,v=>m.x+(tx-m.x)*v);const top=useTransform(e,v=>m.y+(ty-m.y)*v);const width=useTransform(e,v=>m.w+(tw-m.w)*v);const height=useTransform(e,v=>m.h+(th-m.h)*v);const radius=useTransform(e,v=>16*(1-v));
-  const textO=useTransform(scrollYProgress,[0,.2],[1,0]);const textY=useTransform(scrollYProgress,[0,.3],[0,-70]);const shade=useTransform(e,v=>v*.9);const zoom=useTransform(scrollYProgress,[0,.45,.75,1],[1,1,1.22,1]);
+  const textO=useTransform(scrollYProgress,v=>Math.max(0,1-v/.2));const textY=useTransform(scrollYProgress,v=>-70*Math.min(1,v/.3));const shade=useTransform(e,v=>v*.9);const zoom=useTransform(scrollYProgress,v=>v<.45?1:v<.75?1+.22*(v-.45)/.3:1.22-.22*(v-.75)/.25);
   useMotionValueEvent(scrollYProgress,"change",v=>setCtaOn(v>.6));
   const lines=["WE GET YOU","FOUND ON","GOOGLE."];
   const call=hasWhatsAppNumber?whatsappUrl():"mailto:"+CONFIG.email+"?subject=Free%20Call";
