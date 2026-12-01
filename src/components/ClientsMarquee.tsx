@@ -7,6 +7,7 @@ const LOGOS: Record<string, string> = {
   towmates: "/logos/towmates.webp",
   lighteststouch: "/logos/lighteststouch.webp",
   vehiclerecovery999: "/logos/vehiclerecovery999.webp",
+  webuydeadstocks: "https://webuydeadstocks.com/logo.png",
   anaajpur: "https://www.anaajpur.com/cdn/shop/t/6/assets/logo.png?v=108981104758807501521603189626",
 };
 
