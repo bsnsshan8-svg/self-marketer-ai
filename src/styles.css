@@ -445,7 +445,7 @@ button, [role="button"], summary { cursor: pointer; }
 .coin-stage>div:not(.coin-shadow){position:absolute!important;inset:0}
 .coin-shadow{position:absolute;left:16%;right:16%;height:14%;bottom:3%;background:var(--coin-shadow);transform:rotate(-8deg);z-index:-1}
 .coin-css-layer{transform-style:preserve-3d}
-.css-coin-spin{position:absolute;inset:14%;transform-style:preserve-3d;animation:coinSpin 36s linear infinite}
+.css-coin-spin{position:absolute;inset:14%;transform-style:preserve-3d}
 .css-coin{position:relative;width:100%;height:100%;transform-style:preserve-3d}
 .coin-rim,.coin-face{position:absolute;inset:0;width:100%;height:100%;border-radius:50%;object-fit:cover}
 .coin-rim{background:var(--graphic-metal);border:2px solid var(--graphic-soft)}
@@ -455,7 +455,6 @@ button, [role="button"], summary { cursor: pointer; }
 .coin-small{width:210px;max-width:100%;margin:0 auto 32px}
 .coin-static .css-coin-spin{animation:none;transform:none}
 .coin-static .coin-css-layer{transform:none!important}
-@keyframes coinSpin{from{transform:rotateY(0)}to{transform:rotateY(360deg)}}
 .hero-coin-cross{position:absolute;width:20px;height:20px;pointer-events:none}
 .hero-coin-cross::before,.hero-coin-cross::after{content:"";position:absolute;background:var(--graphic-soft)}
 .hero-coin-cross::before{width:100%;height:1px;top:50%}.hero-coin-cross::after{height:100%;width:1px;left:50%}
@@ -648,7 +647,7 @@ button, [role="button"], summary { cursor: pointer; }
 @keyframes platformFloat{from{transform:translate3d(0,-7px,0) rotate(-3deg)}to{transform:translate3d(0,9px,0) rotate(3deg)}}
 .coin-face{inset:1.5%;width:97%;height:97%;border:3px solid var(--graphic-soft);clip-path:circle(50%);overflow:hidden}
 .coin-front{transform:translateZ(16px)}.coin-back{transform:translateZ(-16px) rotateY(180deg);background:var(--graphic-ink);display:grid;place-items:center}
-.coin-back img{display:block;width:91%;height:91%;object-fit:contain;clip-path:circle(50%);transform:rotate(180deg) scaleX(-1)}
+.coin-back img{display:block;width:91%;height:91%;object-fit:contain;clip-path:circle(50%)}
 .rim-9{transform:translateZ(12.5px)}.rim-10{transform:translateZ(15px)}.rim-11{transform:translateZ(-12.5px)}.rim-12{transform:translateZ(-15px)}
 .section-number{position:relative;display:block;width:max-content;max-width:100%;font-size:94px;line-height:1;font-weight:800;color:transparent;-webkit-text-stroke:1px var(--graphic-line-ink);margin-bottom:20px}
 .section-number-fill{position:absolute;inset:0;color:var(--graphic-accent);-webkit-text-stroke:0}

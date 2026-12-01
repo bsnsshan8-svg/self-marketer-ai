@@ -1,6 +1,7 @@
 import { Canvas, useFrame, useLoader, useThree } from "@react-three/fiber";
 import { useEffect, useRef, useState, type RefObject } from "react";
 import { CanvasTexture, Group, SRGBColorSpace, TextureLoader, MathUtils } from "three";
+import { coinYawDegrees } from "../lib/coin-motion";
 
 export type CoinSceneProps = {
   progress: RefObject<number>;
@@ -39,10 +40,7 @@ function Model({ progress, pointer, onSlow, onReady, rimColor, highlightColor }:
     context.beginPath();
     context.arc(512, 512, 450, 0, Math.PI * 2);
     context.clip();
-    context.translate(512, 512);
-    context.rotate(Math.PI);
-    context.scale(-1, 1);
-    context.drawImage(source, -450, -450, 900, 900);
+    context.drawImage(source, 62, 62, 900, 900);
     context.restore();
     const texture = new CanvasTexture(canvas);
     texture.colorSpace = SRGBColorSpace;
@@ -53,9 +51,9 @@ function Model({ progress, pointer, onSlow, onReady, rimColor, highlightColor }:
   }, [front, gl, onReady]);
   useFrame((state, delta) => {
     if (!group.current) return;
-    group.current.rotation.y = state.clock.elapsedTime * 0.15 + progress.current * Math.PI * 2 + pointer.current.x * 0.18;
-    group.current.rotation.x = MathUtils.damp(group.current.rotation.x, -0.15 + pointer.current.y * 0.15, 4, delta);
-    group.current.rotation.z = -0.13;
+    group.current.rotation.y = MathUtils.degToRad(coinYawDegrees(state.clock.elapsedTime, progress.current, pointer.current.x));
+    group.current.rotation.x = MathUtils.damp(group.current.rotation.x, pointer.current.y * 0.15, 4, Math.min(delta, 0.05));
+    group.current.rotation.z = 0;
     const sample = probe.current;
     if (!sample.completed && state.clock.elapsedTime > 2 && !document.hidden) {
       sample.time += delta;
