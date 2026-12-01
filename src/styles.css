@@ -796,3 +796,5 @@ button, [role="button"], summary { cursor: pointer; }
 .ppc-accent-1 .client-logo-img,.ppc-accent-2 .client-logo-img{filter:brightness(0)!important}
 .ppc-accent-1 .client-wordmark,.ppc-accent-2 .client-wordmark{color:#0B1B3B}
 @media(min-width:768px){.hero-flash h1 .headline-mask{display:inline-block;margin-right:.28em}.hero-flash h1{font-size:clamp(46px,6.1vw,98px);max-width:1280px}.hero-flash .cinematic-inner{padding-top:128px;gap:28px}}
+.hero-stage{order:2!important}.hero-flash .cinematic-bottom{order:3!important}
+@media(max-width:767px){.hero-flash .cinematic-inner{gap:22px}.hero-flash h1{font-size:40px}.hero-stage{margin:0}}
