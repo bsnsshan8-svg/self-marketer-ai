@@ -839,3 +839,12 @@ button, [role="button"], summary { cursor: pointer; }
 .hero-static .hero-slot{background:url(/video/hero-poster.webp) center/cover}
 .hero-reveal h1 .hl-2{display:flex;align-items:center;flex-wrap:nowrap}
 @media (max-width:767px){.hero-reveal h1 .hl-2{display:block}}
+.trust-strip{position:relative;z-index:5;padding:34px 0 10px;background:transparent;text-align:center}
+.trust-strip>small{display:block;font-size:11px;letter-spacing:.28em;font-weight:700;color:rgba(245,247,255,.5);margin-bottom:22px}
+.trust-strip .client-logo{height:44px}
+.trust-strip .client-logo-img{height:40px;width:auto;opacity:.8}
+.trust-strip .client-wordmark{font-size:20px;opacity:.7}
+.trust-strip .clients-track{animation-duration:36s}
+.trust-strip .clients-track ul{gap:56px;padding-right:56px}
+@media (max-width:767px){.trust-strip{padding-top:26px}.trust-strip .clients-track ul{gap:36px;padding-right:36px}.trust-strip .client-logo-img{height:32px}}
+.hero-end{bottom:max(2.5svh,14px);gap:10px}.hero-end::before{content:"";position:absolute;left:0;right:0;bottom:-20px;height:180px;background:linear-gradient(to top,rgba(4,10,30,.85),transparent);z-index:-1;pointer-events:none}
