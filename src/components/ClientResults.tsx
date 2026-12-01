@@ -25,7 +25,7 @@ function ResultCard({ result, index }: { result: (typeof clientResults)[number];
 
 export function ClientResults() {
   return <section className="ppc-results" id="results" aria-labelledby="ppc-title"><div className="wrap">
-    <div className="ppc-heading"><div><small className="graphic-eyebrow">Google Ads results <span>02 / RESULTS</span></small><div id="ppc-title"><GraphicTitle>Real numbers</GraphicTitle></div></div><img className="results-brand-mark" src="/logo.png" alt="Self Marketer AI" width={512} height={512} loading="lazy" /></div>
+    <div className="ppc-heading"><div><small className="graphic-eyebrow">What we've done for clients <span>01 / RESULTS</span></small><div id="ppc-title"><GraphicTitle>Results we got for real businesses</GraphicTitle></div></div><img className="results-brand-mark" src="/logo.png" alt="Self Marketer AI" width={512} height={512} loading="lazy" /></div>
     <div className="ppc-grid">{clientResults.map((result, index) => <ResultCard key={result.file} result={result} index={index} />)}</div>
     <p className="ppc-seo">SEO and websites</p>
   </div></section>;

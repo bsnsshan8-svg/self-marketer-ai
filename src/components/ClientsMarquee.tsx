@@ -34,7 +34,7 @@ export function ClientsMarquee() {
 }
 export function TrustStrip() {
   return <section className="trust-strip" aria-label="Brands we have worked with">
-    <small>TRUSTED BY LOCAL BUSINESSES</small>
+    <small>BUSINESSES WE'VE HELPED GET FOUND</small>
     <div className="clients-marquee"><div className="clients-track">{[0, 1].map(copy => <ul key={copy} aria-hidden={copy === 1 ? true : undefined}>{clients.map(client => <li key={client.file}><ClientChip file={client.file} decorative={copy === 1} /></li>)}</ul>)}</div></div>
   </section>;
 }

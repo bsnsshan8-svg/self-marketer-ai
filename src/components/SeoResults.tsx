@@ -18,7 +18,7 @@ function SeoImage({ file, site }: { file: string; site: string }) {
 export function SeoResults() {
   return <section className="seo-section" id="seo" aria-labelledby="seo-title">
     <div className="wrap">
-      <div className="seo-heading"><small className="graphic-eyebrow">SEO RESULTS <span>03 / SEO</span></small><div id="seo-title"><GraphicTitle>More people finding you on Google</GraphicTitle></div><p>Google Search Console growth from SEO we ran.</p></div>
+      <div className="seo-heading"><small className="graphic-eyebrow">SEO RESULTS <span>02 / SEO</span></small><div id="seo-title"><GraphicTitle>More people finding them on Google</GraphicTitle></div><p>Search traffic growth from SEO we ran for our clients. Screenshots from Google Search Console.</p></div>
       <div className="seo-grid">{seoResults.map((r, i) => <article className={`seo-card seo-${r.accent}`} key={r.file} data-parallax={i % 2 === 0 ? -24 : 30}>
         <SeoImage file={r.file} site={r.site} />
         <div className="seo-card-foot"><h3>{r.site}</h3><strong className="seo-stat">{r.claim}</strong></div>

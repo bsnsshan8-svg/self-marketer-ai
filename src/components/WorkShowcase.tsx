@@ -46,7 +46,7 @@ export function WorkShowcase() {
   const { scrollYProgress } = useScroll({ target: stackRef, offset: ["start start", "end end"] });
   return <section className="work-section wk-section" id="websites" aria-labelledby="work-title">
     <div className="wrap work-content">
-      <div className="work-heading"><small className="graphic-eyebrow">WEBSITES WE'VE BUILT <span>05 / WEBSITES</span></small><div id="work-title"><GraphicTitle>Websites that put real businesses online</GraphicTitle></div><p>Live sites we've built and run: e-commerce, trades, tourism, real estate and more. Yours could be next.</p></div>
+      <div className="work-heading"><small className="graphic-eyebrow">WEBSITES WE'VE BUILT <span>03 / WEBSITES</span></small><div id="work-title"><GraphicTitle>Websites we built for them</GraphicTitle></div><p>Live sites for real businesses: e-commerce, trades, tourism, real estate and more. Get one built for you, or learn to do it yourself with the handbook.</p></div>
       <div className="wk-stack" ref={stackRef}>{projects.map((p, i) => <WorkCard p={p} i={i} progress={scrollYProgress} key={p.file} />)}</div>
       <div className="work-chips" aria-label="How we help businesses get online">{helpChips.map(chip => <span key={chip}>{chip}</span>)}</div>
     </div>
