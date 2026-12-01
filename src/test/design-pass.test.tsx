@@ -21,3 +21,10 @@ describe("Design pass content safeguards", () => {
     expect(Array.from(document.querySelectorAll(".work-image-wrap img"), image => image.getAttribute("src"))).toEqual(["/work/wildlens.webp", "/work/mylocalelectrician.webp", "/work/toursaintlucia.webp", "/work/oxeltech.webp"]);
   });
 });
+
+import { seoResults } from "../components/SeoResults";
+describe("SEO results claims", () => {
+  it("uses only the four supplied claims", () => {
+    expect(seoResults.map(r => r.claim)).toEqual(["8x monthly traffic in 6 months","+500% traffic in 3 months","+400% monthly traffic","+400% traffic in 6 months"]);
+  });
+});
