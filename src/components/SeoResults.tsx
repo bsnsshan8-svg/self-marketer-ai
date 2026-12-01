@@ -3,9 +3,9 @@ import { GraphicTitle } from "./Graphics";
 
 export const seoResults = [
   { file: "anaajpur", site: "Anaajpur.com", claim: "8x monthly traffic in 6 months", accent: "violet" },
-  { file: "wesellstocks", site: "Wesellstocks.com", claim: "+500% traffic in 3 months", accent: "mint" },
+  { file: "wesellstocks", site: "Weselldeadlots.com", claim: "+300% traffic in 6 months", accent: "mint" },
   { file: "ihostvps", site: "ihostvps.net", claim: "+400% monthly traffic", accent: "amber" },
-  { file: "windowsvps", site: "Windowsvps.com", claim: "+400% traffic in 6 months", accent: "coral" },
+  { file: "windowsvps", site: "Valleerealestate.ca", claim: "+200% traffic in 2 months", accent: "coral" },
 ] as const;
 
 const seoChips = ["Technical SEO", "Local SEO", "Content", "Google Search Console"];

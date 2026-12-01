@@ -762,3 +762,37 @@ button, [role="button"], summary { cursor: pointer; }
 .seo-chips{display:flex;flex-wrap:wrap;gap:12px;margin-top:110px}.seo-chips span{border-radius:999px;padding:11px 16px;font-size:13px;font-weight:700;color:#0B1B3B}
 .seo-chip-0{background:#A9C1FF}.seo-chip-1{background:#22C58B}.seo-chip-2{background:#FFB020}.seo-chip-3{background:#fff}
 @media(max-width:767px){.seo-section{padding:78px 0}.seo-heading .graphic-title{font-size:38px}.seo-grid{grid-template-columns:minmax(0,1fr);gap:32px}.seo-card:nth-child(n){transform:none}.seo-image-wrap{max-width:480px}.seo-stat{font-size:15px}.seo-chips{margin-top:40px}}
+
+/* ===== v3: hero showreel stage, clean logo wall, proof screenshots ===== */
+.hero-flash-grid{grid-template-columns:1fr!important}
+.hero-flash h1{font-size:clamp(46px,6.6vw,104px)}
+.hero-flash .cinematic-inner{display:flex;flex-direction:column}.hero-flash-grid{order:1;flex:none!important}.hero-flash .cinematic-bottom{order:2}.hero-stage{order:3;width:100%}.hero-flash .hero-scroll-mark{order:4}
+.hero-flash h1 .headline-mask{display:block}
+.hero-stage{position:relative;margin:6px 0 0;perspective:1800px}
+.hero-stage-glow{position:absolute;inset:-6% -4% -10%;background:radial-gradient(ellipse at 50% 60%,rgba(0,61,245,.55),transparent 62%);filter:blur(44px);opacity:.9;pointer-events:none;z-index:0}
+.hero-stage-frame{position:relative;z-index:1;border-radius:26px;overflow:hidden;border:1px solid rgba(190,205,255,.22);background:#050b1d;box-shadow:0 50px 120px -30px rgba(0,30,160,.75),0 0 0 1px rgba(255,255,255,.04) inset;aspect-ratio:16/9;transform:rotateX(2.2deg);transform-origin:50% 100%;transition:transform .8s cubic-bezier(.16,1,.3,1)}
+.hero-stage:hover .hero-stage-frame{transform:rotateX(0)}
+.hero-stage-video,.hero-stage-frame>img{display:block;width:100%;height:100%;object-fit:cover}
+.hero-stage-label{position:absolute;left:18px;bottom:16px;display:flex;align-items:center;gap:9px;padding:9px 14px;border-radius:999px;background:rgba(5,11,29,.62);backdrop-filter:blur(10px);border:1px solid rgba(190,205,255,.2);font-size:10px;letter-spacing:.14em;font-weight:600;color:#F5F7FF}
+.hero-stage-label i{width:7px;height:7px;border-radius:50%;background:#37E58F;box-shadow:0 0 0 4px rgba(55,229,143,.2)}
+@media(max-width:767px){.hero-stage-frame{border-radius:16px;transform:none}.hero-stage-label{left:10px;bottom:10px;padding:7px 10px;font-size:8px}.hero-flash h1{font-size:44px}}
+
+.client-logo{display:inline-flex;align-items:center;justify-content:center;height:96px;padding:0 34px;opacity:.78;transition:opacity .4s,transform .4s}
+.client-logo:hover{opacity:1;transform:translateY(-3px)}
+.client-logo-img{display:block;height:56px;width:auto;max-width:210px;object-fit:contain;filter:brightness(0) invert(1)!important}
+.client-wordmark{font-family:inherit;font-weight:700;font-size:25px;letter-spacing:-.01em;white-space:nowrap;color:var(--logo-ink,#F5F7FF)}
+.ppc-card-top .client-logo{height:70px;padding:0;opacity:1;justify-content:flex-start}
+.ppc-card-top .client-logo-img{height:50px;max-width:170px}
+.ppc-accent-1 .ppc-card,.ppc-accent-2 .ppc-card{--logo-filter:brightness(0);--logo-ink:#0B1B3B}
+.ppc-shot{margin:22px 0 0;border-radius:14px;overflow:hidden;border:1px solid rgba(120,140,200,.35);background:#fff;box-shadow:0 18px 40px -18px rgba(0,0,0,.45)}
+.ppc-shot img{display:block;width:100%;height:auto}
+.ppc-shot figcaption{padding:8px 12px;font-size:10px;letter-spacing:.1em;text-transform:uppercase;background:rgba(11,27,59,.92);color:rgba(245,247,255,.72)}
+.work-image-wrap{aspect-ratio:1280/593!important}.work-image-wrap img{object-fit:cover!important;object-position:top}
+.work-browser{max-width:none!important}
+.work-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.work-card:nth-child(5){grid-column:1 / -1;max-width:calc(50% - 21px);justify-self:center;transform:none!important}
+@media(max-width:767px){.work-card:nth-child(5){max-width:none}.client-logo{height:78px;padding:0 22px}.client-logo-img{height:44px;max-width:150px}.client-wordmark{font-size:20px}}
+
+.ppc-accent-1 .client-logo-img,.ppc-accent-2 .client-logo-img{filter:brightness(0)!important}
+.ppc-accent-1 .client-wordmark,.ppc-accent-2 .client-wordmark{color:#0B1B3B}
+@media(min-width:768px){.hero-flash h1 .headline-mask{display:inline-block;margin-right:.28em}.hero-flash h1{font-size:clamp(46px,6.1vw,98px);max-width:1280px}.hero-flash .cinematic-inner{padding-top:128px;gap:28px}}

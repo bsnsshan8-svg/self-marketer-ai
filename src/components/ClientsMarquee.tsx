@@ -1,11 +1,24 @@
+import { useState } from "react";
 import { clients } from "../lib/client-results";
 import { GraphicTitle } from "./Graphics";
 
+const LOGOS: Record<string, string> = {
+  tiptop: "/logos/tiptop.webp",
+  towmates: "/logos/towmates.webp",
+  lighteststouch: "/logos/lighteststouch.webp",
+  vehiclerecovery999: "/logos/vehiclerecovery999.webp",
+  anaajpur: "https://www.anaajpur.com/cdn/shop/t/6/assets/logo.png?v=108981104758807501521603189626",
+};
+
 export function ClientChip({ file, decorative = false }: { file: string; decorative?: boolean }) {
   const client = clients.find(item => item.file === file);
+  const [failed, setFailed] = useState(false);
   if (!client) return null;
-  return <span className={`client-logo-chip${client.dark ? " client-chip-dark" : " client-chip-light"}`}>
-    <img src={`/clients/${client.file}.webp`} alt={decorative ? "" : client.name} width={client.width} height={72} loading="lazy" decoding="async" />
+  const src = LOGOS[file];
+  return <span className="client-logo">
+    {src && !failed
+      ? <img className="client-logo-img" src={src} alt={decorative ? "" : client.name} height={56} loading="lazy" decoding="async" referrerPolicy="no-referrer" onError={() => setFailed(true)} />
+      : <span className="client-wordmark" aria-hidden={decorative || undefined}>{client.name}</span>}
   </span>;
 }
 

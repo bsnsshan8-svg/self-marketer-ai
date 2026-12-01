@@ -19,7 +19,7 @@ function ResultCard({ result, index }: { result: (typeof clientResults)[number];
     <h3>{client?.name}</h3>
     <div className="ppc-metric" aria-label={`${result.display} ${result.label}`}><span aria-hidden="true">{displayed}</span><small>{result.label}</small></div>
     <div className="ppc-detail">{result.cost === null ? <><b>3.3K</b><span>conversions</span></> : <><b>£{result.cost.toFixed(2)}</b><span>cost per conversion</span></>}</div>
-    <div className="ppc-card-lines" aria-hidden="true" />
+    <figure className="ppc-shot"><img src={`/proof/ppc-${result.file}.webp`} alt={`${client?.name} Google Ads account results`} width={1148} height={552} loading="lazy" decoding="async" /><figcaption>Google Ads account, screenshot</figcaption></figure>
   </motion.article></div>;
 }
 
