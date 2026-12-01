@@ -27,7 +27,7 @@ export function MotionSystem() {
         gsap.fromTo(number, { clipPath: "inset(0 100% 0 0)" }, { clipPath: "inset(0 0% 0 0)", ease: "none", scrollTrigger: { trigger: number, start: "top 92%", end: "top 42%", scrub: 0.7 } });
       });
       gsap.utils.toArray<HTMLElement>(".proof-image-trigger img, .work-image-wrap img").forEach(image => {
-        gsap.fromTo(image, { scale: 1.15, clipPath: "inset(10% 0 10% 0)" }, { scale: 1, clipPath: "inset(0% 0 0% 0)", duration: 1.1, ease: "power4.out", scrollTrigger: { trigger: image, start: "top 92%", toggleActions: "play none none reverse" } });
+        gsap.fromTo(image, { clipPath: "inset(10% 0 10% 0)" }, { clipPath: "inset(0% 0 0% 0)", duration: 1.1, ease: "power4.out", scrollTrigger: { trigger: image, start: "top 92%", toggleActions: "play none none reverse" } });
       });
     }, root);
 

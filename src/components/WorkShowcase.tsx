@@ -18,7 +18,7 @@ export function WorkShowcase() {
       <div className="work-grid">{projects.map((project, index) => <article className={`work-card work-card-${index} work-${project.accent}`} key={project.file}>
         <div className="work-browser" data-parallax={index % 2 === 0 ? -28 : 34}>
           <div className="work-browser-bar"><span className="browser-dots" aria-hidden="true"><i /><i /><i /></span><span className="browser-name">{project.name}</span><ArrowUpRight aria-hidden="true" /></div>
-          <div className="work-image-wrap"><img src={`/work/${project.file}.webp`} alt={`${project.name} website project`} loading="lazy" decoding="async" width={859} height={545} /></div>
+          <div className="work-image-wrap"><img src={`/work/${project.file}.webp`} alt={`${project.name} website project`} loading="lazy" decoding="async" width={320} height={203} /></div>
         </div>
         <div className="work-label"><h3>{project.name}</h3><span>{project.category}</span></div>
       </article>)}</div>
