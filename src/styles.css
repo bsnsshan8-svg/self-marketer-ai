@@ -897,3 +897,16 @@ button, [role="button"], summary { cursor: pointer; }
 .to-top:hover{background:#3b66ff}
 .to-top svg{width:22px;height:22px}
 @media(max-width:767px){.to-top{right:14px;bottom:calc(150px + env(safe-area-inset-bottom));width:46px;height:46px}}
+/* animated footer wordmark */
+.flash-site .footer-wordmark.fw{display:flex;flex-direction:column;align-items:center;gap:.02em;font-size:clamp(46px,13.4vw,210px);line-height:.92;font-weight:800;letter-spacing:-.02em;margin:26px 0 0;-webkit-text-stroke:0;color:transparent;text-wrap:nowrap;white-space:nowrap;padding-bottom:40px;position:relative}
+.fw::before{content:"";position:absolute;left:10%;right:10%;top:20%;bottom:0;background:radial-gradient(ellipse at 50% 55%,rgba(40,110,255,.35),transparent 65%);filter:blur(40px);animation:fwPulse 4s ease-in-out infinite;pointer-events:none}
+.fw-line{display:flex;justify-content:center;position:relative}
+.fw-gap{display:inline-block;width:.3em}
+.fw-ch{display:inline-block;position:relative;color:transparent;background-image:linear-gradient(105deg,#c9d6ff 0%,#c9d6ff 38%,#1a4dff 46%,#4fd3ff 50%,#9b6bff 54%,#c9d6ff 62%,#c9d6ff 100%);background-size:320% 100%;background-clip:text;-webkit-background-clip:text;-webkit-text-stroke:1px rgba(26,77,255,.45);animation:fwSweep 5s linear infinite,fwFloat 3.6s ease-in-out infinite,fwGlow 3.6s ease-in-out infinite;animation-delay:calc(var(--i)*-.16s),calc(var(--i)*-.22s),calc(var(--i)*-.22s);transition:transform .25s cubic-bezier(.16,1,.3,1);cursor:default}
+.fw-ch:hover,.fw-ch:active{transform:translateY(-.08em) scale(1.12);-webkit-text-stroke-color:#4fd3ff}
+@keyframes fwSweep{0%{background-position:120% 0}100%{background-position:-120% 0}}
+@keyframes fwFloat{0%,100%{translate:0 0}50%{translate:0 -.045em}}
+@keyframes fwGlow{0%,100%{filter:drop-shadow(0 0 0 rgba(40,110,255,0))}50%{filter:drop-shadow(0 0 .12em rgba(60,130,255,.65))}}
+@keyframes fwPulse{0%,100%{opacity:.45}50%{opacity:1}}
+@media(max-width:767px){.flash-site .footer-wordmark.fw{font-size:clamp(44px,17.5vw,90px);margin-bottom:100px;padding-bottom:20px}}
+@media(prefers-reduced-motion:reduce){.fw-ch,.fw::before{animation:none}.fw-ch{background-position:50% 0}}
