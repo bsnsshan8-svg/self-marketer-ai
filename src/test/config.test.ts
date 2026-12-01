@@ -12,7 +12,7 @@ describe("Owner contact and pending payment setup", () => {
   });
 
   it("uses the public origin for the site, every sitemap entry and robots sitemap", () => {
-    const origin = "https://self-marketer-spark.lovable.app";
+    const origin = "https://selfmarketer.genrationz.com";
     expect(CONFIG.siteUrl).toBe(origin);
     const sitemap = readFileSync("public/sitemap.xml", "utf8");
     const urls = Array.from(sitemap.matchAll(/<loc>(.*?)<\/loc>/g), match => match[1]);

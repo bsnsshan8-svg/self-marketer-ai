@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /thank-you
 
-Sitemap: https://self-marketer-spark.lovable.app/sitemap.xml
+Sitemap: https://selfmarketer.genrationz.com/sitemap.xml
