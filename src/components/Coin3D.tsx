@@ -12,9 +12,9 @@ class CoinBoundary extends Component<{ children: ReactNode; fallback: ReactNode 
 
 function CSSCoin() {
   return <div className="css-coin-spin"><div className="css-coin">
-    {Array.from({ length: 9 }, (_, i) => <i className={`coin-rim rim-${i}`} key={i} />)}
+    {Array.from({ length: 13 }, (_, i) => <i className={`coin-rim rim-${i}`} key={i} />)}
     <img className="coin-face coin-front" src="/logo.png" width={512} height={512} alt="" />
-    <img className="coin-face coin-back" src="/logo-inverted.webp" width={192} height={192} alt="" />
+    <div className="coin-face coin-back"><img src="/logo.png" width={512} height={512} alt="" /></div>
   </div></div>;
 }
 

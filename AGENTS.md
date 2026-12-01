@@ -35,3 +35,4 @@ use the editor.
 - Read motion preferences after hydration through the shared hook, so server-rendered animation attributes match the first browser render.
 - Use the shared count-up hook with final initial values and a nonzero client-only start on visibility, so SSR and hydration never substitute zero for historical statistics.
 - Render graphical headings with one text node and an aria-hidden CSS-generated fill layer, so the scroll-fill effect does not duplicate DOM heading text.
+- Keep site-wide Lenis/GSAP orchestration in MotionSystem with client-only setup, reduced-motion and native mobile fallbacks, and complete trigger cleanup, so content remains visible before hydration and interaction stays accessible.
