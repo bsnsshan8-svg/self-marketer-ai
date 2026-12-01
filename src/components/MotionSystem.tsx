@@ -11,6 +11,7 @@ export function MotionSystem() {
     root.classList.add("motion-ready");
     const cleanups: Array<() => void> = [];
     const lenis = new Lenis({ lerp: 0.09, smoothWheel: true, syncTouch: false, touchMultiplier: 1 });
+    (window as unknown as {__lenis?:Lenis}).__lenis = lenis;
     const tick = (time: number) => lenis.raf(time * 1000);
     lenis.on("scroll", ScrollTrigger.update);
     gsap.ticker.add(tick);
