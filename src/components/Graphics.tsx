@@ -7,7 +7,7 @@ export function GraphicTitle({ children, className = "" }: { children: string; c
   const reduced = useMotionPreference();
   const { scrollYProgress } = useScroll({ target: ref, offset: ["start 90%", "end 35%"] });
   const clipPath = useTransform(scrollYProgress, value => `inset(0 ${100 - Math.min(1, value) * 100}% 0 0)`);
-  return <h2 ref={ref} className={`graphic-title ${className}`}><span>{children}</span><motion.span className="graphic-title-fill" aria-hidden="true" style={reduced ? { clipPath: "inset(0)" } : { clipPath }}>{children}</motion.span></h2>;
+  return <h2 ref={ref} className={`graphic-title ${className}`}><span>{children}</span><motion.span className="graphic-title-fill" aria-hidden="true" data-text={children} style={reduced ? { clipPath: "inset(0)" } : { clipPath }} /></h2>;
 }
 
 export function WordTicker() {

@@ -1,6 +1,6 @@
 export const CONFIG = {
   stripeLink: "STRIPE_PAYMENT_LINK_PLACEHOLDER",
-  whatsappNumber: "WHATSAPP_NUMBER_PLACEHOLDER",
+  whatsappNumber: "14065058898",
   bookingLink: "",
   email: "azan@genrationz.com",
   metaPixelId: "",
@@ -8,7 +8,7 @@ export const CONFIG = {
   handbookAccessLink: "HANDBOOK_ACCESS_LINK_PLACEHOLDER",
   bumpDescription: "An extra pack of ready-made templates.",
   refundText: "If the handbook is not what you expected, message us within 7 days and we will sort it out.",
-  siteUrl: "https://YOUR-DOMAIN",
+  siteUrl: "https://self-marketer-spark.lovable.app",
 } as const;
 export const hasStripeLink = CONFIG.stripeLink.startsWith("https://");
 export const hasWhatsAppNumber = /^\d{10,15}$/.test(CONFIG.whatsappNumber) && !CONFIG.whatsappNumber.includes("PLACEHOLDER");

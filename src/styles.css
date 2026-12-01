@@ -436,6 +436,7 @@ button, [role="button"], summary { cursor: pointer; }
 .graphic-title{position:relative;font-size:72px;font-weight:800;line-height:1.03;letter-spacing:0;max-width:100%;margin:0;text-wrap:balance;color:transparent;-webkit-text-stroke:1px currentColor}
 .graphic-title>span:first-child{-webkit-text-stroke:1px var(--graphic-paper)}
 .graphic-title-fill{position:absolute;inset:0;color:var(--graphic-soft);-webkit-text-stroke:0}
+.graphic-title-fill::after{content:attr(data-text)}
 .hero-flash{height:auto;min-height:min(950px,94svh);max-height:none;padding:0;background:var(--graphic-mesh)}
 .hero-flash::before{background:var(--graphic-grid);background-size:96px 96px;opacity:.22;inset:0;width:auto;height:auto;border-radius:0}
 .hero-flash::after{background:none}

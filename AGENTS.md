@@ -33,3 +33,5 @@ use the editor.
 - Keep the decorative coin renderer in a lazy CoinScene module mounted by Coin3D only after hydration and while visible; CSS geometry covers mobile, reduced motion, unavailable WebGL and sustained low frame rates without changing layout.
 - Keep supplied PPC facts and client logo metadata in a browser-safe data module with concrete numeric tests, so display animation never changes historical account values.
 - Read motion preferences after hydration through the shared hook, so server-rendered animation attributes match the first browser render.
+- Use the shared count-up hook with final initial values and a nonzero client-only start on visibility, so SSR and hydration never substitute zero for historical statistics.
+- Render graphical headings with one text node and an aria-hidden CSS-generated fill layer, so the scroll-fill effect does not duplicate DOM heading text.
