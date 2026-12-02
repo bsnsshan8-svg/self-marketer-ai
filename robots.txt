@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /thank-you
 
-Sitemap: https://selfmarketer.genrationz.com/sitemap.xml
+Sitemap: https://selfmarketer.pro/sitemap.xml
