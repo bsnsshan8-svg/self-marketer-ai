@@ -2,6 +2,7 @@ export const CONFIG = {
   stripeLink: "STRIPE_PAYMENT_LINK_PLACEHOLDER",
   whatsappNumber: "14065058898",
   bookingLink: "",
+  calendlyLink: "https://calendly.com/d/y6m-9rd-xdj/30min",
   email: "azan@genrationz.com",
   metaPixelId: "",
   googleTagId: "",

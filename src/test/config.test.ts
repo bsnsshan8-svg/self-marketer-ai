@@ -16,7 +16,7 @@ describe("Owner contact and pending payment setup", () => {
     expect(CONFIG.siteUrl).toBe(origin);
     const sitemap = readFileSync("public/sitemap.xml", "utf8");
     const urls = Array.from(sitemap.matchAll(/<loc>(.*?)<\/loc>/g), match => match[1]);
-    expect(urls).toEqual([origin + "/", origin + "/privacy", origin + "/terms", origin + "/refunds"]);
+    expect(urls).toEqual([origin + "/", origin + "/apply", origin + "/privacy", origin + "/terms", origin + "/refunds"]);
     expect(readFileSync("public/robots.txt", "utf8")).toContain("Sitemap: " + origin + "/sitemap.xml");
   });
 

@@ -28,9 +28,10 @@ export const faqs = [
  ["What is the handbook, and how do I get it?","It is a digital handbook. After payment, you get access on the thank-you page and by email."],
  ["Do I need to be technical?","No. Every step is written simply, with examples you can follow."],
  ["Will this work for my type of business?","It works best for businesses that serve people in one area, such as clinics, restaurants, shops, salons, schools and local services."],
- ["What does the Rs 1,00,000 package include?","It includes a 4-page website, Google Business Profile setup, Google and Meta campaigns, a footfall plan, lead tracking, and the complete handbook with a team walk-through."],
+ ["What does the done-for-you package include?","It includes a 4-page website, Google Business Profile setup, Google and Meta campaigns, a footfall plan, lead tracking, and the complete handbook with a team walk-through."],
  ["Who pays for the ads?","You pay Google and Meta directly from your own accounts. You own the accounts and keep control of your ad budget."],
- ["What are the monthly options?","Both are optional. Support is Rs 20,000 per month (about $70) for updates and help. The ongoing retainer is Rs 40,000 per month (about $140) and also covers managing your services, including ad management. You can start or stop either any time."],
+ ["How much does the done-for-you package cost?","It is a custom price. After a short sales call, where we learn about your business, we give you one clear price for the setup. There is no obligation."],
+ ["Is there ongoing support?","It is optional. If you want help after the setup, such as updates or managing your services including ads, we quote it on the same call. You can start or stop any time."],
  ["Can I pay from a Pakistani bank card?","Card payments are processed by Stripe. If your card is declined, message us on WhatsApp and we will help you find another way."],
  ["Is there a refund?","If the handbook is not what you expected, message us within 7 days and we will sort it out."],
  ["Are you guaranteeing results?","No. We guarantee the work, setup and support. Results depend on your business, offer, location and market."]
