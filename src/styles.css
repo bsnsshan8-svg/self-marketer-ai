@@ -1017,3 +1017,19 @@ button, [role="button"], summary { cursor: pointer; }
 .fd-card figcaption b{font-size:20px;font-weight:800}
 .fd-card figcaption span{font-size:14px;color:rgba(255,255,255,.75)}
 @media(max-width:767px){.fd-section{padding:64px 0}.fd-grid{grid-template-columns:minmax(0,1fr);gap:20px}}
+
+/* Workshop feedback slider */
+.ws-wrap{margin-top:64px}
+.ws-head{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:20px}
+.ws-head .vr-sub{margin:0}
+.ws-nav{display:flex;gap:10px}
+.ws-nav button{width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.28);background:rgba(255,255,255,.08);color:#fff;font-size:20px;line-height:1;cursor:pointer;transition:background .2s}
+.ws-nav button:hover,.ws-nav button:focus-visible{background:rgba(255,255,255,.22)}
+.ws-track{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch;padding:4px 2px 8px}
+.ws-track::-webkit-scrollbar{display:none}
+.ws-track:focus-visible{outline:3px solid #8FA8FF;outline-offset:4px;border-radius:12px}
+.ws-slide{flex:0 0 min(86%,400px);scroll-snap-align:start;margin:0;border:1px solid rgba(255,255,255,.14);border-radius:24px;background:#121212;padding:12px;height:540px;display:flex}
+.ws-frame{display:flex;flex-direction:column;justify-content:center;gap:10px;width:100%;min-height:0}
+.ws-frame img{display:block;width:100%;height:auto;max-height:100%;object-fit:contain;border-radius:14px}
+.ws-note{margin:14px 4px 0;font-size:13px;color:rgba(255,255,255,.62)}
+@media(max-width:767px){.ws-wrap{margin-top:48px}.ws-slide{height:500px}}

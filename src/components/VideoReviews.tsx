@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { GraphicTitle } from "./Graphics";
+import { WorkshopFeedback } from "./WorkshopFeedback";
 
 // Edit titles here when you have the client names.
 export const videoReviews = [
@@ -40,6 +41,7 @@ export function VideoReviews() {
         <button type="button" className="vr-open" onClick={() => window.open(`/proof/${c.name}.webp`, "_blank", "noopener")} aria-label={`Open full screenshot: ${c.title}`}><img src={`/proof/${c.name}.webp`} alt={`${c.title}: client message screenshot`} width={c.w} height={c.h} loading="lazy" decoding="async" /></button>
         <figcaption><b>{c.title}</b><span>{c.note}</span></figcaption>
       </figure>)}</div>
+      <WorkshopFeedback />
     </div>
   </section>;
 }
