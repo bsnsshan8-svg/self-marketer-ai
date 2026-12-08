@@ -995,3 +995,13 @@ button, [role="button"], summary { cursor: pointer; }
 .vr-play{position:absolute;left:50%;top:50%;width:68px;height:68px;margin:-34px 0 0 -34px;border-radius:50%;background:#fff;box-shadow:0 10px 30px rgba(0,0,0,.35)}
 .vr-play::after{content:"";position:absolute;left:27px;top:20px;border-left:22px solid #003DF5;border-top:14px solid transparent;border-bottom:14px solid transparent}
 @media(max-width:767px){.vr-section{padding:72px 0}.vr-grid{grid-template-columns:minmax(0,1fr);gap:20px}}
+
+.vr-sub{margin:56px 0 20px;font-size:20px;font-weight:700;color:#fff}
+.vr-proofs{align-items:start}
+.vr-proof{margin:0}
+.vr-proof a{display:block;border-radius:16px;overflow:hidden;background:#111}
+.vr-proof img{display:block;width:100%;height:auto}
+.vr-proof figcaption{margin:14px 6px 6px;display:grid;gap:4px}
+.vr-proof figcaption b{font-size:16px}
+.vr-proof figcaption span{font-size:14px;line-height:1.5;color:rgba(255,255,255,.78)}
+.vr-proof .vr-open{display:block;width:100%;padding:0;border:0;cursor:zoom-in;border-radius:16px;overflow:hidden;background:#111}

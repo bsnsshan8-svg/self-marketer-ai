@@ -8,6 +8,13 @@ export const videoReviews = [
   { id: "5CZLtJtsEAM", title: "Hashim Saeed, CEO, webuydeadstock" },
 ] as const;
 
+// Client chat screenshots (shared with permission). Figures are the clients' own rough estimates.
+export const chatProofs = [
+  { name: "vr-hasnain-1", w: 784, h: 492, title: "Dr. Hasnain, monthly client", note: "About 5 calls each day, 3 patients showed up yesterday and 2 today." },
+  { name: "vr-hasnain-2", w: 1080, h: 465, title: "Dr. Hasnain, one month later", note: "\"Results are better than my expectations.\" Roughly 70k from the ads, 40 to 50 percent of calls visit. His own estimate." },
+  { name: "vr-tabbasum", w: 877, h: 369, title: "Dr. Tabbasum, new monthly client", note: "3 calls and 2 messages in one day, and 1 patient showed up the same day." },
+] as const;
+
 function VideoCard({ id, title, index }: { id: string; title: string; index: number }) {
   const [playing, setPlaying] = useState(false);
   return <article className="vr-card">
@@ -28,6 +35,11 @@ export function VideoReviews() {
     <div className="wrap">
       <div className="vr-heading"><small className="graphic-eyebrow">CLIENT VIDEO REVIEWS <span>REVIEWS</span></small><div id="vr-title"><GraphicTitle>Hear it from them</GraphicTitle></div><p>Real clients, in their own words.</p></div>
       <div className="vr-grid">{videoReviews.map((v, i) => <VideoCard key={v.id} id={v.id} title={v.title} index={i} />)}</div>
+      <h3 className="vr-sub">And their messages to us</h3>
+      <div className="vr-grid vr-proofs">{chatProofs.map((c) => <figure className="vr-card vr-proof" key={c.name}>
+        <button type="button" className="vr-open" onClick={() => window.open(`/proof/${c.name}.webp`, "_blank", "noopener")} aria-label={`Open full screenshot: ${c.title}`}><img src={`/proof/${c.name}.webp`} alt={`${c.title}: client message screenshot`} width={c.w} height={c.h} loading="lazy" decoding="async" /></button>
+        <figcaption><b>{c.title}</b><span>{c.note}</span></figcaption>
+      </figure>)}</div>
     </div>
   </section>;
 }
