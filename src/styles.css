@@ -1005,3 +1005,15 @@ button, [role="button"], summary { cursor: pointer; }
 .vr-proof figcaption b{font-size:16px}
 .vr-proof figcaption span{font-size:14px;line-height:1.5;color:rgba(255,255,255,.78)}
 .vr-proof .vr-open{display:block;width:100%;padding:0;border:0;cursor:zoom-in;border-radius:16px;overflow:hidden;background:#111}
+
+/* Founders */
+.fd-section{padding:96px 0;background:linear-gradient(160deg,#0B1B3B,#0a2a6b);color:#fff}
+.fd-heading{margin-bottom:40px}
+.fd-heading p{margin:14px 0 0;color:rgba(255,255,255,.78);font-size:16px}
+.fd-grid{display:grid;grid-template-columns:repeat(2,minmax(0,360px));gap:28px;justify-content:start}
+.fd-card{margin:0;border-radius:24px;overflow:hidden;background:#0B1B3B;border:1px solid rgba(255,255,255,.14)}
+.fd-card img{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover}
+.fd-card figcaption{display:grid;gap:2px;padding:16px 20px 20px;color:#fff}
+.fd-card figcaption b{font-size:20px;font-weight:800}
+.fd-card figcaption span{font-size:14px;color:rgba(255,255,255,.75)}
+@media(max-width:767px){.fd-section{padding:64px 0}.fd-grid{grid-template-columns:minmax(0,1fr);gap:20px}}
