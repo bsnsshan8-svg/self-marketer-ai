@@ -978,3 +978,20 @@ button, [role="button"], summary { cursor: pointer; }
 .apply-fail{margin-top:24px;padding:18px;border-radius:14px;background:#fff3d4;color:#6b5314;font-size:13.5px;line-height:1.6}.apply-fail p{margin:6px 0 12px;color:inherit;font-size:13.5px}.apply-fail div{display:flex;gap:10px;flex-wrap:wrap}
 .apply-foot{margin-top:22px;font-size:13px;color:#aebbd6;text-align:center}.apply-foot a{color:#8FA8FF}
 @media(max-width:740px){.apply{padding:120px 0 70px}.apply-card{padding:22px 18px;border-radius:18px}.apply-grid,.apply-two{grid-template-columns:1fr}.apply-steps span{display:none}.apply-steps li{justify-content:center}.apply-steps li.now span{display:inline}.apply-btn{padding:0 22px}.apply-nav{flex-wrap:wrap}}
+
+/* Video reviews */
+.vr-section{position:relative;padding:110px 0;background:linear-gradient(160deg,#0B1B3B,#0a2a6b);color:#fff;overflow:hidden}
+.vr-heading{margin-bottom:44px}
+.vr-heading p{margin:14px 0 0;max-width:520px;color:rgba(255,255,255,.78);font-size:16px}
+.vr-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.vr-card{border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.05);border-radius:24px;padding:14px;backdrop-filter:blur(6px)}
+.vr-card h3{margin:14px 6px 6px;font-size:17px;font-weight:700}
+.vr-frame{position:relative;aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:#000}
+.vr-frame iframe,.vr-thumb{position:absolute;inset:0;width:100%;height:100%;border:0}
+.vr-thumb{display:block;padding:0;cursor:pointer;background:#000}
+.vr-thumb img{width:100%;height:100%;object-fit:cover;opacity:.88;transition:opacity .25s,transform .35s}
+.vr-thumb:hover img,.vr-thumb:focus-visible img{opacity:1;transform:scale(1.03)}
+.vr-thumb:focus-visible{outline:3px solid #8FA8FF;outline-offset:-3px}
+.vr-play{position:absolute;left:50%;top:50%;width:68px;height:68px;margin:-34px 0 0 -34px;border-radius:50%;background:#fff;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+.vr-play::after{content:"";position:absolute;left:27px;top:20px;border-left:22px solid #003DF5;border-top:14px solid transparent;border-bottom:14px solid transparent}
+@media(max-width:767px){.vr-section{padding:72px 0}.vr-grid{grid-template-columns:minmax(0,1fr);gap:20px}}
