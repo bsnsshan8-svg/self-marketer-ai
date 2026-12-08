@@ -3,9 +3,9 @@ import { GraphicTitle } from "./Graphics";
 
 // Edit titles here when you have the client names.
 export const videoReviews = [
-  { id: "yBcfTxn5WU8", title: "Client review 1" },
-  { id: "JL-Z5SkzpGM", title: "Client review 2" },
-  { id: "5CZLtJtsEAM", title: "Client review 3" },
+  { id: "yBcfTxn5WU8", title: "Owen Burrows, Director, BOE House Limited" },
+  { id: "JL-Z5SkzpGM", title: "Haider Al Younis, Manager, Tiptop-Einrichtung" },
+  { id: "5CZLtJtsEAM", title: "Hashim Saeed, CEO, webuydeadstock" },
 ] as const;
 
 function VideoCard({ id, title, index }: { id: string; title: string; index: number }) {
