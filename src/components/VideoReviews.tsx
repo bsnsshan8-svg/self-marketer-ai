@@ -12,7 +12,7 @@ export const videoReviews = [
 export const chatProofs = [
   { name: "vr-hasnain-1", w: 784, h: 492, title: "Dr. Hasnain, monthly client", note: "About 5 calls each day, 3 patients showed up yesterday and 2 today." },
   { name: "vr-hasnain-2", w: 1080, h: 465, title: "Dr. Hasnain, one month later", note: "\"Results are better than my expectations.\" Roughly 70k from the ads, 40 to 50 percent of calls visit. His own estimate." },
-  { name: "vr-tabbasum", w: 877, h: 369, title: "Dr. Tabbasum, new monthly client", note: "3 calls and 2 messages in one day, and 1 patient showed up the same day." },
+  { name: "vr-tabbasum", w: 877, h: 231, title: "Dr. Tabbasum, new monthly client", note: "3 calls and 2 messages in one day, and 1 patient showed up the same day." },
 ] as const;
 
 function VideoCard({ id, title, index }: { id: string; title: string; index: number }) {
