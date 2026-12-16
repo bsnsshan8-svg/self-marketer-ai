@@ -3,7 +3,7 @@ export const CONFIG = {
   whatsappNumber: "14065058898",
   bookingLink: "",
   calendlyLink: "https://calendly.com/d/y6m-9rd-xdj/30min",
-  email: "azan@genrationz.com",
+  email: "selfmarketerai@gmail.com",
   metaPixelId: "",
   googleTagId: "",
   handbookAccessLink: "HANDBOOK_ACCESS_LINK_PLACEHOLDER",
