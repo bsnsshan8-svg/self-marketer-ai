@@ -1,8 +1,8 @@
 import { GraphicTitle } from "./Graphics";
 
 const founders = [
-  { name: "Azan Tariq", role: "Co-Founder", img: "/azan-tariq-v2.webp", bio: "Founder of Genrationz LLC, an international digital marketing company, with 9 years of market experience." },
-  { name: "Farhan Ali", role: "Co-Founder", img: "/farhan-ali-v2.webp", bio: "Founder of Zero Apples a Day, a digital marketing agency specialised for doctors." },
+  { name: "Azan Tariq", role: "Co-Founder", img: "/azan-tariq-v3.webp", bio: "Founder of Genrationz LLC, an international digital marketing company, with 9 years of market experience." },
+  { name: "Farhan Ali", role: "Co-Founder", img: "/farhan-ali-v3.webp", bio: "Founder of Zero Apples a Day, a digital marketing agency specialised for doctors." },
 ] as const;
 
 export function Founders() {
