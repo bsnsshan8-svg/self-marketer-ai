@@ -1016,6 +1016,7 @@ button, [role="button"], summary { cursor: pointer; }
 .fd-card figcaption{display:grid;gap:2px;padding:16px 20px 20px;color:#fff}
 .fd-card figcaption b{font-size:20px;font-weight:800}
 .fd-card figcaption span{font-size:14px;color:rgba(255,255,255,.75)}
+.fd-card figcaption .fd-bio{margin:10px 0 0;color:rgba(255,255,255,.85);font-size:14px;line-height:1.55}
 @media(max-width:767px){.fd-section{padding:64px 0}.fd-grid{grid-template-columns:minmax(0,1fr);gap:20px}}
 
 /* Workshop feedback slider */
